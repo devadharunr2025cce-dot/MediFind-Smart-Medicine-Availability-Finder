@@ -1,0 +1,5 @@
+node_modules/
+frontend/dist/
+frontend/.env
+backend/.env
+MediFind_Fullstack.zip
